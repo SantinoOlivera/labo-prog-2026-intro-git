@@ -1,0 +1,2 @@
+El mecanismo CyclicBarrier sirve para sincronizar una cantidad fija de hilos. Este mecanismo basicamente hace que hasta que una cierta cantidad de hilos haya llegado a un punto se bloquean, una vez que llega el ultimo que cumple con la cantidad fijada hace que los otros hilos bloqueados se liberen.
+Algo muy util que tiene este mecanismo es que el ultimo que libera a los otros hilos puede ejecutar una funcion que se asigne, lo cual puede ser de gran utilidad cuando se quiera realizar una especie de gestion de todos los hilos sin este conocer a los otros.
